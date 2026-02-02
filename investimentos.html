@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finanças - Investimentos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Investimentos</h1>
+      <div class="portfolio-summary">
+        <p class="portfolio-label">Patrimônio Total</p>
+        <p class="portfolio-value">R$ 45.780,00</p>
+        <p class="portfolio-change positive">+R$ 2.340,00 (+5.4%)</p>
+      </div>
+    </header>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finanças - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Finanças</h1>
+      <div class="balance-card">
+        <p class="balance-label">Saldo Total</p>
+        <p class="balance-amount">R$ 12.450,00</p>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <div class="stats-grid">
+        <!-- BOTÃO FLUTUANTE -->
+<button class="fab" id="openModal">＋</button>
+
+<!-- MODAL DE CADASTRO -->
+<div class="modal hidden" id="transactionModal">
+  <div class="modal-content">
+    <h3>Nova Transação</h3>
+
+    <input type="text" id="descInput" placeholder="Descrição">
+    <input type="number" id="valueInput" placeholder="Valor">
+
+    <select id="typeInput">
+      <option value="income">Entrada</option>
+      <option value="expense">Despesa</option>
+    </select>
+
+    <button type="button" id="saveTransaction">Salvar</button>
+
+    <button type="button" id="closeModal">Cancelar</button>
+
+  </div>
+</div>
+
+        <div class="stat-card income">
+          <div class="stat-icon">↑</div>
+          <div class="stat-info">
+            <p class="stat-label">Receitas</p>
+            <p class="stat-value">R$ 8.500,00</p>
+          </div>
+        </div>
+        <div class="stat-card expense">
+          <div class="stat-icon">↓</div>
+          <div class="stat-info">
+            <p class="stat-label">Despesas</p>
+            <p class="stat-value">R$ 3.200,00</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="transactions-section">
+        <h2>Transações Recentes</h2>
+        <div class="transaction-list" id="transactionList">
+          <div class="transaction-item income">
+            <div class="transaction-left">
+              <div class="transaction-icon income">↑</div>
+              <div class="transaction-info">
+                <p class="transaction-title">Salário</p>
+                <p class="transaction-date">15/01/2026</p>
+              </div>
+            </div>
+            <p class="transaction-amount income">+ R$ 5.000,00</p>
+          </div>
+
+          <div class="transaction-item expense">
+            <div class="transaction-left">
+              <div class="transaction-icon expense">↓</div>
+              <div class="transaction-info">
+                <p class="transaction-title">Supermercado</p>
+                <p class="transaction-date">12/01/2026</p>
+              </div>
+            </div>
+            <p class="transaction-amount expense">- R$ 450,00</p>
+          </div>
+
+          <div class="transaction-item income">
+            <div class="transaction-left">
+              <div class="transaction-icon income">↑</div>
+              <div class="transaction-info">
+                <p class="transaction-title">Freelance</p>
+                <p class="transaction-date">10/01/2026</p>
+              </div>
+            </div>
+            <p class="transaction-amount income">+ R$ 2.500,00</p>
+          </div>
+
+          <div class="transaction-item expense">
+            <div class="transaction-left">
+              <div class="transaction-icon expense">↓</div>
+              <div class="transaction-info">
+                <p class="transaction-title">Aluguel</p>
+                <p class="transaction-date">05/01/2026</p>
+              </div>
+            </div>
+            <p class="transaction-amount expense">- R$ 1.500,00</p>
+          </div>
+
+          <div class="transaction-item expense">
+            <div class="transaction-left">
+              <div class="transaction-icon expense">↓</div>
+              <div class="transaction-info">
+                <p class="transaction-title">Conta de Luz</p>
+                <p class="transaction-date">03/01/2026</p>
+              </div>
+            </div>
+            <p class="transaction-amount expense">- R$ 180,00</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="mobile-nav">
+      <a href="index.html" class="nav-item active">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="relatorios.html" class="nav-item">
+        <span class="nav-icon">📊</span>
+        <span class="nav-label">Relatórios</span>
+      </a>
+      <a href="investimentos.html" class="nav-item">
+        <span class="nav-icon">📈</span>
+        <span class="nav-label">Investimentos</span>
+      </a>
+    </nav>
+  </div>
+
+  
+</body>
+</html>
+    <main class="main-content">
+      <button class="fab-invest" id="openInvestModal">＋</button>
+
+<div class="modal hidden" id="investModal">
+  <div class="modal-content">
+    <h3>Novo Investimento</h3>
+    <input id="invName" placeholder="Nome do ativo">
+    <input id="invValue" type="number" placeholder="Valor investido">
+    <select id="invType">
+      <option value="Ações">Ações</option>
+      <option value="Fundos">Fundos</option>
+      <option value="Renda Fixa">Renda Fixa</option>
+      <option value="Cripto">Cripto</option>
+    </select>
+    <button id="saveInvest">Salvar</button>
+    <button id="closeInvest">Cancelar</button>
+  </div>
+</div>
+
+      <div class="allocation-section">
+        <h3>Alocação de Ativos</h3>
+        <div class="allocation-chart">
+          <div class="allocation-item">
+            <div class="allocation-bar stocks" style="width: 45%;"></div>
+            <div class="allocation-info">
+              <span class="allocation-name">Ações</span>
+              <span class="allocation-percentage">45%</span>
+            </div>
+          </div>
+          <div class="allocation-item">
+            <div class="allocation-bar funds" style="width: 30%;"></div>
+            <div class="allocation-info">
+              <span class="allocation-name">Fundos</span>
+              <span class="allocation-percentage">30%</span>
+            </div>
+          </div>
+          <div class="allocation-item">
+            <div class="allocation-bar bonds" style="width: 20%;"></div>
+            <div class="allocation-info">
+              <span class="allocation-name">Renda Fixa</span>
+              <span class="allocation-percentage">20%</span>
+            </div>
+          </div>
+          <div class="allocation-item">
+            <div class="allocation-bar crypto" style="width: 5%;"></div>
+            <div class="allocation-info">
+              <span class="allocation-name">Cripto</span>
+              <span class="allocation-percentage">5%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="investments-list">
+  <h3>Nenhum investimento cadastrado</h3>
+  <p style="color:#64748b;font-size:14px">
+    Cadastre entradas primeiro para começar seus investimentos.
+  </p>
+</div>
+
+    </main>
+
+    <nav class="mobile-nav">
+      <a href="index.html" class="nav-item">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="relatorios.html" class="nav-item">
+        <span class="nav-icon">📊</span>
+        <span class="nav-label">Relatórios</span>
+      </a>
+      <a href="investimentos.html" class="nav-item active">
+        <span class="nav-icon">📈</span>
+        <span class="nav-label">Investimentos</span>
+      </a>
+    </nav>
+  </div>
+
+  <script src="investimentos.js"></script>
+
+</body>
+</html>

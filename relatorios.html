@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finanças - Relatórios</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Relatórios</h1>
+    </header>
+
+    <main class="main-content">
+      <div class="period-selector">
+        <button class="period-btn active" data-period="mes">Mês</button>
+        <button class="period-btn" data-period="trimestre">Trimestre</button>
+        <button class="period-btn" data-period="ano">Ano</button>
+      </div>
+
+      <div class="chart-card">
+        <h3>Receitas vs Despesas</h3>
+        <div class="chart-container">
+          <canvas id="incomeExpenseChart"></canvas>
+        </div>
+      </div>
+
+      <div class="summary-cards">
+        <div class="summary-card">
+          <p class="summary-label">Total de Receitas</p>
+          <p class="summary-value income"></p>
+          <p class="summary-change positive"></p>
+        </div>
+        <div class="summary-card">
+          <p class="summary-label">Total de Despesas</p>
+          <p class="summary-value expense"></p>
+          <p class="summary-change negative"></p>
+        </div>
+        <div class="summary-card">
+          <p class="summary-label">Economia</p>
+          <p class="summary-value"></p>
+          <p class="summary-change positive"></p>
+        </div>
+      </div>
+<section class="transactions-section">
+  <h3>Histórico de Transações</h3>
+  <div class="transaction-list" id="reportList"></div>
+</section>
+ <button id="printReport" class="print-btn">🖨️ Imprimir Relatório</button>
+      
+    </main>
+
+    <nav class="mobile-nav">
+      <a href="index.html" class="nav-item">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="relatorios.html" class="nav-item active">
+        <span class="nav-icon">📊</span>
+        <span class="nav-label">Relatórios</span>
+      </a>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="chart.js"></script>
+</body>
+</html>
